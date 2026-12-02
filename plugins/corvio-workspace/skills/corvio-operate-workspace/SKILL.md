@@ -62,12 +62,19 @@ including the supported results of completed work, and their document projection
 A complete work artifact can carry that evidence; its presence does not request
 a separate whole-carrier transformation. Choosing a maintainable Document or
 Heading for current knowledge is part of this reconciliation, even when no matching
-leaf exists yet. When retention of a genuine Host-native output file is authorized,
-preserve its exact bytes through the same Source intake and identify it as the
-Host's work result, distinct from its original inputs. Selected source extraction
-preserves attributable claims and coverage; it does not promise to reproduce every
-line in a Page. An attributable statement can retain a chat-native observation
-without claiming uploaded original bytes; do not invent a file wrapper to change
+leaf exists yet. A completed local artifact that is authorized for retention and needed to
+support the current remote result is part of that result's evidence, not merely a
+later archive. Its final bytes need a readable finalized Source before the
+WorkEvent declaring that result has sufficient evidence. Select that returned
+Source with the supporting inputs in the same WorkEvent, keeping result and input
+roles distinct. A draft, an earlier input or a later upload does not establish
+the finished artifact that this event relies on. This dependency comes from the
+requested result and retention authority, not a filename or the presence of a file.
+Selected source extraction preserves attributable claims and coverage; it does
+not promise to reproduce every line in a Page. Independent attributable
+observations can be retained without claiming uploaded original bytes or waiting
+for unrelated artifacts. Explicit local-only material or unavailable retention
+authority remains outside Source intake; do not invent a file wrapper to change
 the semantic owner.
 A requested whole-carrier transformation, broader Project topology change or
 Memory/Skill admission stays with the existing organization/Question owner. Judge
@@ -96,10 +103,17 @@ and revision. Reconciliation preserves the original protected sources on every
 derivative. Reported use proves neither approval nor unobserved execution, and
 one observed result does not establish a universal method.
 
-The WorkEvent is the single reconciliation owner for that selected packet. Use a
-stable client event identity across retries and consume its operation receipt
-before claiming knowledge or documents were published. Do not follow it with a
-second Question/organization or generic learning pass for the same changes. A
+The WorkEvent is the single reconciliation owner for that selected packet. Its
+accepted or running receipt establishes ongoing work, not published knowledge or
+document effects. The operation reconciles those projections against their
+current revisions; editing the same projections separately while it is pending
+changes the premises being checked rather than completing that packet. Keep its
+completion with the same operation's terminal effect and current readback. A
+failed or deadline-bound operation remains unfinished, with its stable handle
+and actual failure available for evidence-led recovery; a substitute write does
+not prove that reconciliation succeeded. Independent legal work stays separate.
+Use a stable client event identity across retries. Do not follow the packet with
+a second Question/organization or generic learning pass for the same changes. A
 prior semantic operation that already incorporated this packet likewise needs no
 duplicate WorkEvent. Incidental edits, greetings and work with no lasting value
 need no capture call. Explicit local-only material and unavailable consent stop
@@ -242,7 +256,7 @@ Question merely for bookkeeping; this means no semantic review was opened, not t
 still interpret sources, decide owners, synthesize knowledge or adopt a new user preference/method, the ordinary semantic and learning
 loop remains in force. A batch size or file format alone never settles that choice.
 
-This is Corvio Skill release `1.7.108`.
+This is Corvio Skill release `1.7.109`.
 It implements `coding_agent_collaboration` contract version `2026-10-25.1`, compatibility family `coding-agent-collaboration-v1`, and
 supports server revisions from `2026-09-09.4`. Exact revision equality means package freshness;
 compatibility is determined by the family and minimum supported revision. Remote MCP and the official `corvio` CLI expose the same
