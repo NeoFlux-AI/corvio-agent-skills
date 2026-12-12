@@ -20,7 +20,9 @@ concurrency:
 
 jobs:
   publish:
-    runs-on: ubuntu-24.04
+    runs-on:
+      group: corvio-mini-public
+      labels: [self-hosted, Linux, corvio-ci-linux]
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
