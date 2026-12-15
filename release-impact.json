@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
   "current_candidate": {
-    "status": "PRIVATE_EXACT_PUBLICATION_IDENTITY_SUCCESSOR_PENDING_CURRENT_SOURCE_QUALIFICATION_AND_NORMAL_RELEASE",
-    "release_version": "1.7.109",
+    "status": "IMMUTABLE_PUBLICATION_IDENTITY_ALIGNMENT_PENDING_NORMAL_RELEASE",
+    "release_version": "1.7.110",
     "source_parents": [
-      "7ff58d98bd8854e8b747531c7724f836c5d3502e"
+      "6684b3d98f9a20bf4f6b6b10d5d27cd09c356a45"
     ],
     "public_profile": "public",
     "enhanced_hook_requires_separate_authorization": true,
     "production_acceptance": "NOT_RUN",
     "public_publication": "NOT_RUN",
-    "prior_complete_candidate_context": "prior_current_candidate_1_7_108"
+    "prior_complete_candidate_context": "prior_current_candidate_1_7_109"
   },
-  "release_version": "1.7.109",
+  "release_version": "1.7.110",
   "contract_revision": "2026-10-25.1",
   "compatibility_family": "coding-agent-collaboration-v1",
   "minimum_supported_revision": "2026-09-09.4",
-  "change_summary": "Immutable1.7.109 for current reviewed Host final-result Source and same-WorkEvent completion; only release identity advances relative to7ff. Published108/5fb is preserved. Actual7ff A2 and scoped transfer retain their separate receipts, not a109 full gate/public release. Compatibility/scopes, Runtime/schema/Oracle, no-Hook and enhanced trust remain; all FAIL/UNKNOWN/UNRUN and CLI48 protected authentication are conserved.",
+  "change_summary": "Advance immutable package identity to 1.7.110 for the stable Demo checkpoint. Relative to published 1.7.109, the existing public release workflow uses the Corvio public self-hosted runner. Preserve that source and all published tags; Skill, hook and server semantics are byte-identical after normalizing the release number. No new permission, schema, compatibility revision, CLI or enhanced-Hook scope. Current-source qualification and website/GitHub readback remain required.",
   "projections": {
     "canonical_skill": {
       "disposition": "changed",
@@ -24,31 +24,14 @@
         ".agents/skills/corvio-operate-workspace/SKILL.md",
         ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json"
       ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection canonical_skill: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Existing canonical Skill guidance is fully conserved except release identity; refreshed first-party internal review binds the actual digest. Current input references retain their original source/authority/completion boundaries. Installed loading and OAuth remain independent."
+      "note": "Only immutable release identity changes. Exact inverse preserves the complete published109 Skill semantics; prior review and effect boundaries remain separate."
     },
-    "external_marketplaces": {
-      "disposition": "external_pending",
-      "paths": [],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection external_marketplaces: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Official protected source/assets follow the existing authorized publisher. External directory submissions, listing/review and physical Host/customer effects remain unproved; no active contact is manufactured."
-    },
-    "harness_and_mainline": {
+    "server_contract": {
       "disposition": "changed",
       "paths": [
-        "backend/tests/living_memory/test_midpoint_natural_a2.py",
-        "backend/tests/unit/test_mcp_native_host_isolation.py",
-        "docs/logbook/entries/2026-11-19/035000-codex-immutable-host-skill-109-publication-identity.md",
-        "docs/logbook/weekly/2026-11-09_to_2026-11-15.md",
-        "docs/logbook/weekly/2026-11-16_to_2026-11-22.md",
-        "docs/rfc/coding-agent-second-brain-loop-mainline-v1.md",
-        "docs/rfc/deploy-release-mainline-v1.md",
-        "docs/rfc/normal-work-artifact-capture-owner-v1.md"
+        "backend/app/application/developer_platform/coding_agent_collaboration.py"
       ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection harness_and_mainline: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Only listed current differences are new against published107; full previous Main/RFC/logbook decisions remain in the historical projection record. Local recovery, critical import identity and version maintenance keep source qualification separate from wholeCI/Native/business. The approved headerless Plugin regression and exact per-invocation clock diagnostic are maintained; original preflight/CI failures remain preserved. No production guidance change."
-    },
-    "help_center": {
-      "disposition": "unchanged_compatible",
-      "paths": [],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection help_center: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Public Help source is compatible with the same canonical public no-Hook builder and installation boundaries. New version is supplied by the existing package projection; no unchanged historical Help text is claimed as a new source edit."
+      "note": "Advertise the same 1.7.110 package identity as the four manifests. Contract revision, family, minimum revision, scopes and tool behavior remain exact after release-number normalization."
     },
     "package_manifests": {
       "disposition": "changed",
@@ -56,43 +39,53 @@
         "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
-        "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh",
-        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json"
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh"
       ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection package_manifests: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Four Plugin manifests share the new immutable identity. Current MCP delivery declarations retain their inherited reviewed source and do not grant scope or prove loading. Public export excludes Hooks; enhanced-only source retains its separate trust boundary and scalar-equivalent activation."
-    },
-    "package_setup": {
-      "disposition": "unchanged_compatible",
-      "paths": [],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection package_setup: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Actual SETUP changes inherited in the current complete source remain listed, while README/history already published107 stay compatible. Prior release notes are preserved as history; build/publication/current loading are separate."
+      "note": "Four manifests and the enhanced-only hook share immutable identity110. Public export continues to exclude Hooks; no new enhanced activation or permission is authorized."
     },
     "public_release_assets": {
-      "disposition": "unchanged_compatible",
-      "paths": [],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection public_release_assets: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. The canonical website/archive builder source is unchanged and consumes the new reviewed inputs/version. Its future produced bytes and website/GitHub parity need actual release readback; source compatibility does not claim public availability."
+      "disposition": "changed",
+      "paths": [
+        "packaging/corvio-agent-skills/.github/workflows/publish-release-assets.yml"
+      ],
+      "note": "Preserve the already-committed public self-hosted release runner change. The canonical archive builder is unchanged; protected publication and website/GitHub byte parity are still required."
+    },
+    "harness_and_mainline": {
+      "disposition": "changed",
+      "paths": [
+        "docs/logbook/entries/2026-12-14/163200-codex-demo-checkpoint-package-identity.md",
+        "docs/rfc/deploy-release-mainline-v1.md",
+        "docs/logbook/weekly/2026-12-14_to_2026-12-20.md"
+      ],
+      "note": "Document original immutable-version preflight refusal, source-only identity inverse and normal release boundary. No production Prompt or semantic instruction is rewritten."
     },
     "release_evidence": {
       "disposition": "changed",
       "paths": [
-        "backend/tests/unit/test_product_guidance_and_mcp_contract.py",
-        "scripts/validation/harness_suites.json"
+        "docs/logbook/entries/2026-12-14/163200-codex-demo-checkpoint-package-identity.md"
       ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection release_evidence: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Only actual source differences in recorded evidence owners are listed. All old Harness/native/control failures and executed-source boundaries remain. New package/source gates run only on the actual successor; no whole pass follows from source hashes or unchanged tests."
-    },
-    "server_contract": {
-      "disposition": "changed",
-      "paths": [
-        "backend/app/api/public_v1/mcp_routes.py",
-        "backend/app/application/developer_platform/coding_agent_collaboration.py"
-      ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection server_contract: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Advertised Plugin version advances with manifests; inherited current Source/ACL/completeness/selected-item and WorkEvent result contracts remain in the complete candidate. Exact original UTF8 windows preserve the preview, verify immutable original SHA and current policy/ACL before and after IO, and return bounded same-SHA continuation. Compatibility revision/family and scopes are unchanged. New host/provider/production acceptance is not inferred."
+      "note": "Source conservation and package preflight are independent of final deployment. Preserve publication300c failure and require current source qualification, real health and public package parity."
     },
     "workspace_cli": {
-      "disposition": "changed",
-      "paths": [
-        "backend/app/core/config.py"
-      ],
-      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection workspace_cli: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. CLI48 optional device scopes and exact product942 authority remain independently bound. This Skill identity does not bump either npm package or move CLI48. Both npm packages/four aliases/production readback still await protected authenticated recovery; original404/401 remain."
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Existing CLI beta48 identities and npm publication remain unchanged. This package metadata adjustment does not change either CLI or its permissions."
+    },
+    "help_center": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Existing Help and installation wording remains compatible. Its current package/version projection is generated by the canonical builder."
+    },
+    "package_setup": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Existing setup, no-Hook public profile, OAuth consent and loaded-session boundaries remain compatible; no new installer behavior."
+    },
+    "external_marketplaces": {
+      "disposition": "external_pending",
+      "paths": [],
+      "note": "No external directory submission or marketplace review is claimed. The authorized official source/assets publisher remains part of normal release."
     }
   },
   "local_context_delivery_candidate": {
@@ -661,5 +654,96 @@
       "sha256": "188a0f3672f3280adb808d64bfdf36e468290e8feaaae75f66ade504f67d4cc2"
     },
     "distribution": "Server prompt owner; Skill109/CLI/package bytes unchanged; no external publish"
-  }
+  },
+  "prior_projection_decisions_1_7_109": {
+    "canonical_skill": {
+      "disposition": "changed",
+      "paths": [
+        ".agents/skills/corvio-operate-workspace/SKILL.md",
+        ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection canonical_skill: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Existing canonical Skill guidance is fully conserved except release identity; refreshed first-party internal review binds the actual digest. Current input references retain their original source/authority/completion boundaries. Installed loading and OAuth remain independent."
+    },
+    "external_marketplaces": {
+      "disposition": "external_pending",
+      "paths": [],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection external_marketplaces: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Official protected source/assets follow the existing authorized publisher. External directory submissions, listing/review and physical Host/customer effects remain unproved; no active contact is manufactured."
+    },
+    "harness_and_mainline": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/living_memory/test_midpoint_natural_a2.py",
+        "backend/tests/unit/test_mcp_native_host_isolation.py",
+        "docs/logbook/entries/2026-11-19/035000-codex-immutable-host-skill-109-publication-identity.md",
+        "docs/logbook/weekly/2026-11-09_to_2026-11-15.md",
+        "docs/logbook/weekly/2026-11-16_to_2026-11-22.md",
+        "docs/rfc/coding-agent-second-brain-loop-mainline-v1.md",
+        "docs/rfc/deploy-release-mainline-v1.md",
+        "docs/rfc/normal-work-artifact-capture-owner-v1.md"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection harness_and_mainline: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Only listed current differences are new against published107; full previous Main/RFC/logbook decisions remain in the historical projection record. Local recovery, critical import identity and version maintenance keep source qualification separate from wholeCI/Native/business. The approved headerless Plugin regression and exact per-invocation clock diagnostic are maintained; original preflight/CI failures remain preserved. No production guidance change."
+    },
+    "help_center": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection help_center: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Public Help source is compatible with the same canonical public no-Hook builder and installation boundaries. New version is supplied by the existing package projection; no unchanged historical Help text is claimed as a new source edit."
+    },
+    "package_manifests": {
+      "disposition": "changed",
+      "paths": [
+        "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection package_manifests: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Four Plugin manifests share the new immutable identity. Current MCP delivery declarations retain their inherited reviewed source and do not grant scope or prove loading. Public export excludes Hooks; enhanced-only source retains its separate trust boundary and scalar-equivalent activation."
+    },
+    "package_setup": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection package_setup: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Actual SETUP changes inherited in the current complete source remain listed, while README/history already published107 stay compatible. Prior release notes are preserved as history; build/publication/current loading are separate."
+    },
+    "public_release_assets": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection public_release_assets: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. The canonical website/archive builder source is unchanged and consumes the new reviewed inputs/version. Its future produced bytes and website/GitHub parity need actual release readback; source compatibility does not claim public availability."
+    },
+    "release_evidence": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/unit/test_product_guidance_and_mcp_contract.py",
+        "scripts/validation/harness_suites.json"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection release_evidence: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Only actual source differences in recorded evidence owners are listed. All old Harness/native/control failures and executed-source boundaries remain. New package/source gates run only on the actual successor; no whole pass follows from source hashes or unchanged tests."
+    },
+    "server_contract": {
+      "disposition": "changed",
+      "paths": [
+        "backend/app/api/public_v1/mcp_routes.py",
+        "backend/app/application/developer_platform/coding_agent_collaboration.py"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection server_contract: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. Advertised Plugin version advances with manifests; inherited current Source/ACL/completeness/selected-item and WorkEvent result contracts remain in the complete candidate. Exact original UTF8 windows preserve the preview, verify immutable original SHA and current policy/ACL before and after IO, and return bounded same-SHA continuation. Compatibility revision/family and scopes are unchanged. New host/provider/production acceptance is not inferred."
+    },
+    "workspace_cli": {
+      "disposition": "changed",
+      "paths": [
+        "backend/app/core/config.py"
+      ],
+      "note": "Current109 against immutable108/5fbf6c27: only actual changed paths; complete prior108 decisions preserved. Current 1.7.108 projection workspace_cli: exact differences against published107 are listed; previous complete decisions are retained under prior_projection_decisions_1_7_107. CLI48 optional device scopes and exact product942 authority remain independently bound. This Skill identity does not bump either npm package or move CLI48. Both npm packages/four aliases/production readback still await protected authenticated recovery; original404/401 remain."
+    }
+  },
+  "prior_current_candidate_1_7_109": {
+    "status": "PRIVATE_EXACT_PUBLICATION_IDENTITY_SUCCESSOR_PENDING_CURRENT_SOURCE_QUALIFICATION_AND_NORMAL_RELEASE",
+    "release_version": "1.7.109",
+    "source_parents": [
+      "7ff58d98bd8854e8b747531c7724f836c5d3502e"
+    ],
+    "public_profile": "public",
+    "enhanced_hook_requires_separate_authorization": true,
+    "production_acceptance": "NOT_RUN",
+    "public_publication": "NOT_RUN",
+    "prior_complete_candidate_context": "prior_current_candidate_1_7_108"
+  },
+  "prior_change_summary_1_7_109": "Immutable1.7.109 for current reviewed Host final-result Source and same-WorkEvent completion; only release identity advances relative to7ff. Published108/5fb is preserved. Actual7ff A2 and scoped transfer retain their separate receipts, not a109 full gate/public release. Compatibility/scopes, Runtime/schema/Oracle, no-Hook and enhanced trust remain; all FAIL/UNKNOWN/UNRUN and CLI48 protected authentication are conserved."
 }
