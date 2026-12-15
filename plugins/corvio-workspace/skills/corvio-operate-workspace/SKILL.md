@@ -136,6 +136,13 @@ authorizes another write path.
 
 ## First use: loaded guidance and compatibility are different facts
 
+For partner connection setup, repair or an upgrade from one-time intake to a
+continuing connection, or for discovering, selecting or capturing an original
+through an existing partner connection, read [enterprise-integration-setup.md](references/enterprise-integration-setup.md)
+completely before the first relevant configuration, authorization or source
+intake action. It connects the available transport to the user's selected purpose
+and current result; ordinary Workspace work continues through this Skill.
+
 Once this Skill is loaded, ordinary search, read, create and exact edits already have their operating guidance. Use `get_collaboration_contract(response_mode=freshness_only)` to check the live connection/version; `full` is not another prerequisite. The unchanged API default is `full` for compatibility, so specify the mode. Retrieve the full Collaboration Contract when guidance is unavailable, setup or authorization is unresolved, an advanced capability needs inspection, or recovery lacks decision-grade facts. Read the Authoring Contract for unfamiliar rich/typed content, not as a prerequisite to ordinary Markdown.
 
 Updates help users keep working with accurate capabilities. The server's live contract, installed package, and guidance already loaded
@@ -256,7 +263,7 @@ Question merely for bookkeeping; this means no semantic review was opened, not t
 still interpret sources, decide owners, synthesize knowledge or adopt a new user preference/method, the ordinary semantic and learning
 loop remains in force. A batch size or file format alone never settles that choice.
 
-This is Corvio Skill release `1.7.110`.
+This is Corvio Skill release `1.7.111`.
 It implements `coding_agent_collaboration` contract version `2026-10-25.1`, compatibility family `coding-agent-collaboration-v1`, and
 supports server revisions from `2026-09-09.4`. Exact revision equality means package freshness;
 compatibility is determined by the family and minimum supported revision. Remote MCP and the official `corvio` CLI expose the same

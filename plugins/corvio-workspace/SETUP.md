@@ -46,8 +46,9 @@ Decide qualification before placement: a similar Skill in another Project blocks
 and an ordinary project-fact Page is not a substitute for a qualifying reusable method.
 
 When an already-authorized durable Work Model update relies on user-selected attachments clearly about that subject, preserve the sources
-and use one organization mission for both evidence and the affected owners or topology; do not mutate from pasted excerpts while leaving
-the sources local. Attachment presence alone is still not write consent.
+through the same Source intake, then use available WorkEvent for selected current cognition and its document projections. A requested
+whole-carrier transformation, broader Project topology change or Memory/Skill admission keeps its established organization/Question
+owner. Consume the chosen operation's effects and current readback without a duplicate pass. Attachment presence alone is still not write consent.
 
 Long-running Questions keep one durable `operation_id` across host turns and reconnects. Use bounded `get_question` reads, copy
 `progress_cursor` into `after_cursor`, and surface only meaningful phase changes. These milestones are not hidden reasoning or a final
@@ -62,7 +63,9 @@ Verify the package before installing. The canonical manifest is
 <https://corvio.ai/developers/skills/corvio-operate-workspace/manifest.json> and the public source is
 <https://github.com/NeoFlux-AI/corvio-agent-skills>. The Plugin contains two reviewed Skills, standard Agent Plugin `plugin.json` and
 `mcp.json`, Claude/Codex compatibility manifests, `.mcp.json`, and this setup guide. The default `public` export has no Hook files or
-declarations. Check `BUILD_PROFILE.json` and the complete `MANIFEST.sha256`; a separately selected `enhanced` export retains the
+declarations. For a full repository export, verify `BUILD_PROFILE.json` and the complete `MANIFEST.sha256`. For the downloaded flat
+Plugin ZIP, verify its SHA-256 against the canonical manifest's `claude_plugin_sha256`, then inspect `BUILD_PROFILE.json` and the package
+contents. The flat ZIP does not include the full export's root checksum ledger. A separately selected `enhanced` export retains the
 `SessionStart` activation Hook and needs explicit user authorization and host trust before installation. The Hook only prints static guidance and does not read files or make network requests; the canonical Skill remains the detailed semantic owner. Stop
 if the source or SHA-256 does not match.
 
@@ -100,6 +103,16 @@ The tested clean CodeBuddy session discovered `corvio` as connecting, then retur
 login when that message appears; this is separate from the subsequent Corvio OAuth consent and Workspace Grant.
 
 ## 2. Identify the installed source before changing anything
+
+When the user's next task is partner access setup, repair or connection upgrade,
+or discovering, selecting or capturing an original through an existing partner
+connection, read the bundled
+`skills/corvio-operate-workspace/references/enterprise-integration-setup.md`
+completely with the main Skill before the first relevant configuration,
+authorization or source intake action. It keeps application installation, personal consent,
+selected original intake and continuing background work tied to their actual
+identity, purpose and result. Installing this Plugin alone completes none of
+those external connection steps.
 
 When shell access is available, run `claude plugin list` and inspect the Corvio entry. Report the exact source and visible version.
 
