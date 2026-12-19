@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
   "current_candidate": {
-    "name": "tob_current_source_immutable_skill_identity111",
-    "source_base": "813dc77b889f552f309f734270df1ef0582fdcee",
-    "published_main": "aa48f39ba549b1d57f2d6f3eaeaa6ee1a4cde24e",
-    "immutable_prior_release_source": "131099fa3b970c4091c227632b1597ae13a24123",
-    "downstream": "ORIGINAL_COMPLETE_QUALIFICATION_AND_PUBLICATION_PENDING"
+    "name": "enterprise_integration_current_source_immutable112",
+    "source_base": "53bb7050bcc34fe5e4cce5375aeea18d4590ccfe",
+    "published_main": "853ea91265f9a9e936078a097bd752987408abb6",
+    "immutable_prior_release_source": "853ea91265f9a9e936078a097bd752987408abb6",
+    "downstream": "COMPLETE_CURRENT_QUALIFICATION_AND_PROTECTED_PUBLICATION_PENDING"
   },
-  "release_version": "1.7.111",
+  "release_version": "1.7.112",
   "contract_revision": "2026-10-25.1",
   "compatibility_family": "coding-agent-collaboration-v1",
   "minimum_supported_revision": "2026-09-09.4",
-  "change_summary": "New immutable1.7.111 for the complete current To B/EI source against already published110/131099fa. Seven release-only inverse substitutions conserve complete813 guidance/server/manifests/enhanced Hook. All prior histories and110 projection decisions are retained; compatibility, scopes, CLI and business DAG behavior remain unchanged by this identity increment. Complete source, production and protected website/GitHub parity remain pending.",
+  "change_summary": "Prepare immutable 1.7.112 for the existing official Skill/Plugin enterprise setup and current personal-source-use guidance. Public 1.7.111 is already published from 853ea912; its website and GitHub Skill/Plugin bytes match. Preserve prior preparation, qualification and failure records. Complete current-source qualification, application deployment and protected publication remain required; existing scope, source/AI/action authority and contract family remain unchanged by the release identity.",
   "projections": {
     "canonical_skill": {
       "disposition": "changed",
       "paths": [
-        ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json",
         ".agents/skills/corvio-operate-workspace/SKILL.md",
-        ".agents/skills/corvio-operate-workspace/references/enterprise-integration-setup.md"
+        ".agents/skills/corvio-operate-workspace/references/enterprise-integration-setup.md",
+        ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 2 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate. Current canonical source-review metadata is now a real delta: the original analyzer binds all six unchanged qualified source files, preserves the complete old review, and reports zero blocker/warning. New Host or independent review is not claimed."
     },
     "external_marketplaces": {
       "disposition": "external_pending",
@@ -30,43 +30,15 @@
     "harness_and_mainline": {
       "disposition": "changed",
       "paths": [
-        "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
         "backend/tests/integration/test_feishu_employee_import_authority.py",
-        "backend/tests/unit/test_feishu_employee_read_custody.py",
-        "docs/adr/0086-feishu-customer-custody-and-employee-doc-read-authority.md",
-        "docs/logbook/entries/2026-12-11/175400-codex-ei-original-operation-recovery.md",
-        "docs/logbook/entries/2026-12-11/180400-codex-ei-expand-migration-compatibility.md",
-        "docs/logbook/entries/2026-12-11/183800-codex-ei-worker-progress-recovery.md",
-        "docs/logbook/entries/2026-12-12/101500-codex-ei-employee-read-customer-app-preflight.md",
-        "docs/logbook/entries/2026-12-12/110000-codex-ei-employee-read-customer-app-implementation.md",
-        "docs/logbook/entries/2026-12-12/133000-codex-ei-chat-installation-and-employee-authority.md",
-        "docs/logbook/entries/2026-12-12/133500-codex-ei-official-partner-setup-reference.md",
-        "docs/logbook/entries/2026-12-12/135100-codex-ei-agent-configured-source-read-phase.md",
-        "docs/logbook/entries/2026-12-12/140600-codex-ei-import-installation-and-package-projections.md",
-        "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
-        "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
-        "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
-        "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
-        "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
-        "docs/logbook/entries/2026-12-12/evidence/135100-ei-function-setup-agent-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
-        "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
-        "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
         "docs/logbook/weekly/2026-12-14_to_2026-12-20.md",
         "docs/rfc/deploy-release-mainline-v1.md",
         "docs/rfc/ei-feishu-customer-credential-employee-read-authority-v1.md",
         "docs/rfc/enterprise-integration-onboarding-mainline-v1.md",
-        "docs/rfc/feishu-minutes-original-source-v1.md",
         "docs/rfc/tob-run-dag-visualization-candidate-v1.md",
-        "docs/rfc/world-model-dag-convergence-candidate-v1.md",
-        "docs/runbooks/FEISHU_ENTERPRISE_ONBOARDING.md",
         "scripts/validation/harness_suites.json"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 7 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
     },
     "help_center": {
       "disposition": "unchanged_compatible",
@@ -82,90 +54,41 @@
         "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 5 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
     },
     "package_setup": {
-      "disposition": "changed",
-      "paths": [
-        "packaging/corvio-agent-skills/plugins/corvio-workspace/SETUP.md"
-      ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 0 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
     },
     "public_release_assets": {
       "disposition": "changed",
       "paths": [
         ".agents/skills/corvio-operate-workspace/SKILL.md",
-        "frontend/src/app/(default)/developers/skills/corvio-operate-workspace/references/enterprise-integration-setup.md/route.ts",
-        "frontend/src/lib/developerSkillPackage.ts",
         "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
         "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
-        "scripts/export-official-agent-skills.sh"
+        ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending. The unchanged canonical builder consumes changed original Skill/manifests to generate new111 ZIP/hash identities; existing reviewed EI reference/export differences are retained."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 5 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate. Current canonical source-review metadata is now a real delta: the original analyzer binds all six unchanged qualified source files, preserves the complete old review, and reports zero blocker/warning. New Host or independent review is not claimed."
     },
     "release_evidence": {
       "disposition": "changed",
       "paths": [
-        "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
-        "backend/tests/integration/test_ei_source_migration_compatibility.py",
         "backend/tests/integration/test_feishu_interaction_grant_transactions.py",
-        "backend/tests/living_memory/test_explicit_operation_recovery.py",
-        "backend/tests/living_memory/test_world_model_mcp_catalog.py",
-        "backend/tests/living_memory/world_model_catalog_declaration.py",
-        "docs/logbook/entries/2026-12-12/073900-codex-ei-feishu-minutes-original-reader.md",
-        "docs/logbook/entries/2026-12-12/091300-codex-ei-minute-source-admission-and-retry.md",
-        "docs/logbook/entries/2026-12-12/124500-codex-ei-github-oauth-console-readback.md",
-        "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
-        "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
-        "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
-        "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
-        "docs/logbook/entries/2026-12-12/151900-codex-ei-minute-source-current-employee-integration.md",
-        "docs/logbook/entries/2026-12-12/153200-codex-ei-current-main-source-reconciliation.md",
-        "docs/logbook/entries/2026-12-12/154600-codex-ei-minute-settings-and-native-module-coverage.md",
-        "docs/logbook/entries/2026-12-12/160000-codex-ei-existing-connection-original-guidance.md",
-        "docs/logbook/entries/2026-12-12/161400-codex-ei-bot-fixture-and-core-source-custody.md",
-        "docs/logbook/entries/2026-12-12/163300-codex-ei-current-github-metadata-and-runtime-config.md",
-        "docs/logbook/entries/2026-12-12/163700-codex-ei-complete-owner-module-successor.md",
-        "docs/logbook/entries/2026-12-12/164600-codex-ei-current-official-skill-source-review.md",
-        "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
-        "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
-        "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
-        "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
-        "docs/logbook/evidence/2026-12-12/151900-ei-minute-source-current-employee-qualification.json",
-        "docs/logbook/evidence/2026-12-12/153200-ei-current-main-source-reconciliation.json",
-        "docs/logbook/evidence/2026-12-12/154600-ei-minute-settings-source-qualification.json",
-        "docs/logbook/evidence/2026-12-12/160000-ei-existing-connection-original-guidance.json",
-        "docs/logbook/evidence/2026-12-12/161400-ei-bot-fixture-and-core-source-custody.json",
-        "docs/logbook/evidence/2026-12-12/163300-ei-current-github-app-metadata.json",
-        "docs/logbook/evidence/2026-12-12/163300-ei-github-slack-runtime-config-preparation.json",
-        "docs/logbook/evidence/2026-12-12/163700-ei-current-complete-owner-module-qualification.json",
-        "docs/logbook/evidence/2026-12-12/164600-ei-current-official-skill-source-review.json",
-        "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
-        "docs/logbook/evidence/2026-12-15/072100-tob-immutable-skill-publication-identity.json",
-        "docs/reports/ei-provider-console-readback-2026-12-12.json",
-        "frontend/src/lib/developerSkillPackage.test.ts",
         "infra/aca/release-compatibility.json",
-        "scripts/tests/test_export_official_agent_skills.sh",
         "scripts/validation/harness_suites.json"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 3 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
     },
     "server_contract": {
       "disposition": "changed",
       "paths": [
         "backend/app/application/developer_platform/coding_agent_collaboration.py",
-        "backend/app/application/living_memory/ingestion.py",
-        "backend/app/application/living_memory/mcp.py",
-        "backend/app/application/living_memory/operation_recovery.py",
-        "backend/app/application/worker_jobs/result_metadata.py",
         "workers/python/worker.py"
       ],
-      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 2 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
     },
     "workspace_cli": {
       "disposition": "unchanged_compatible",
@@ -5707,5 +5630,456 @@
     "original_failed_owner": "/tmp/corvio-rockbot-tob-release-v17-assembled-serialized-original-mainline-20261215",
     "original_failure": "agent_skills_immutable_version_conflict",
     "owning_logbook": "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md"
+  },
+  "historical_111_preparation_candidate": {
+    "name": "tob_current_source_immutable_skill_identity111",
+    "source_base": "813dc77b889f552f309f734270df1ef0582fdcee",
+    "published_main": "aa48f39ba549b1d57f2d6f3eaeaa6ee1a4cde24e",
+    "immutable_prior_release_source": "131099fa3b970c4091c227632b1597ae13a24123",
+    "downstream": "ORIGINAL_COMPLETE_QUALIFICATION_AND_PUBLICATION_PENDING"
+  },
+  "current_immutable_112_preparation": {
+    "contract": "enterprise_integration_current_immutable_release_preparation_v1",
+    "status": "APPLIED_CANDIDATE_LOCAL_OFFICIAL_BUILD_QUALIFIED_FULL95_AND_PROTECTED_PUBLICATION_PENDING",
+    "prior_public_release": "1.7.111",
+    "prior_public_source": "853ea91265f9a9e936078a097bd752987408abb6",
+    "prior_verified_archive_and_source": "/tmp/corvio-ei-organization-group-20261214-v1/current-public111-archive-and-source-qualified-v2049.json",
+    "prior_public_Skill_zip_sha256": "5239710bcab30d81370f6dcff5b94a2e582a81ca32d0410b705c044608114c85",
+    "prior_public_Plugin_zip_sha256": "16dba7709e8c05843d126138fbbe62799685c7a461237662873a1f2fa4824856",
+    "old_111_preparation_history_preserved": true,
+    "contract_revision_changed": false,
+    "compatibility_family_changed": false,
+    "scope_or_authority_inferred_from_publication": false,
+    "source_freeze": "current-EI-complete337-source-original95-All-v2030.json",
+    "full95_Harness_All": "ORIGINAL_FULL337_TIMEOUT_PRESERVED_FRESH_CURRENT_PENDING",
+    "protected_release_workflow": "scripts/release-agent-skills.sh",
+    "final_public_latest_recheck_required": true,
+    "original_source_freeze": "current-EI-complete337-source-original95-All-v2030.json",
+    "latest_public_readback": "/tmp/corvio-ei-organization-group-20261214-v1/current-public111-latest-and112-visibility-qualified-v2123.json",
+    "native_structural_complete105": "/tmp/corvio-ei-organization-group-20261214-v1/current-native-structural-source-complete105-qualified-v2124.json",
+    "complete_acquisition_history_module": {
+      "status": "QUALIFIED_COMPLETE45_AND_ALL11_ACTUAL_OWNERS_ZERO",
+      "receipt": "/tmp/corvio-ei-organization-group-20261214-v1/current-acquisition-history-complete45-qualified-v2128.json"
+    },
+    "local_official_builder": {
+      "status": "QUALIFIED_BOTH_ZIPS_AND_12_CANONICAL_BYTE_MATCHES_NOT_PUBLISHED",
+      "receipt": "/tmp/corvio-ei-organization-group-20261214-v1/current-immutable112-official-builder-qualified-v2130.json"
+    }
+  },
+  "prior_complete112_projection_decisions_v3203": {
+    "canonical_skill": {
+      "disposition": "changed",
+      "paths": [
+        ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json",
+        ".agents/skills/corvio-operate-workspace/SKILL.md",
+        ".agents/skills/corvio-operate-workspace/references/enterprise-integration-setup.md"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "external_marketplaces": {
+      "disposition": "external_pending",
+      "paths": [],
+      "note": "External directory submissions and approval remain pending. The mandatory managed public repository/immutable Release/website parity is executed by the original protected publisher, not inferred from this source commit."
+    },
+    "harness_and_mainline": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
+        "backend/tests/integration/test_feishu_employee_import_authority.py",
+        "backend/tests/unit/test_feishu_employee_read_custody.py",
+        "docs/adr/0086-feishu-customer-custody-and-employee-doc-read-authority.md",
+        "docs/logbook/entries/2026-12-11/175400-codex-ei-original-operation-recovery.md",
+        "docs/logbook/entries/2026-12-11/180400-codex-ei-expand-migration-compatibility.md",
+        "docs/logbook/entries/2026-12-11/183800-codex-ei-worker-progress-recovery.md",
+        "docs/logbook/entries/2026-12-12/101500-codex-ei-employee-read-customer-app-preflight.md",
+        "docs/logbook/entries/2026-12-12/110000-codex-ei-employee-read-customer-app-implementation.md",
+        "docs/logbook/entries/2026-12-12/133000-codex-ei-chat-installation-and-employee-authority.md",
+        "docs/logbook/entries/2026-12-12/133500-codex-ei-official-partner-setup-reference.md",
+        "docs/logbook/entries/2026-12-12/135100-codex-ei-agent-configured-source-read-phase.md",
+        "docs/logbook/entries/2026-12-12/140600-codex-ei-import-installation-and-package-projections.md",
+        "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
+        "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
+        "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
+        "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
+        "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
+        "docs/logbook/entries/2026-12-12/evidence/135100-ei-function-setup-agent-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
+        "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
+        "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
+        "docs/logbook/weekly/2026-12-14_to_2026-12-20.md",
+        "docs/rfc/deploy-release-mainline-v1.md",
+        "docs/rfc/ei-feishu-customer-credential-employee-read-authority-v1.md",
+        "docs/rfc/enterprise-integration-onboarding-mainline-v1.md",
+        "docs/rfc/feishu-minutes-original-source-v1.md",
+        "docs/rfc/tob-run-dag-visualization-candidate-v1.md",
+        "docs/rfc/world-model-dag-convergence-candidate-v1.md",
+        "docs/runbooks/FEISHU_ENTERPRISE_ONBOARDING.md",
+        "scripts/validation/harness_suites.json"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "help_center": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "No source change in this projection against the immutable published110 baseline. Preserve its current behavior and independent acceptance boundaries; do not claim a changed path or new deployed effect."
+    },
+    "package_manifests": {
+      "disposition": "changed",
+      "paths": [
+        "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "package_setup": {
+      "disposition": "changed",
+      "paths": [
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/SETUP.md"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "public_release_assets": {
+      "disposition": "changed",
+      "paths": [
+        ".agents/skills/corvio-operate-workspace/SKILL.md",
+        "frontend/src/app/(default)/developers/skills/corvio-operate-workspace/references/enterprise-integration-setup.md/route.ts",
+        "frontend/src/lib/developerSkillPackage.ts",
+        "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
+        "scripts/export-official-agent-skills.sh"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending. The unchanged canonical builder consumes changed original Skill/manifests to generate new111 ZIP/hash identities; existing reviewed EI reference/export differences are retained."
+    },
+    "release_evidence": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
+        "backend/tests/integration/test_ei_source_migration_compatibility.py",
+        "backend/tests/integration/test_feishu_interaction_grant_transactions.py",
+        "backend/tests/living_memory/test_explicit_operation_recovery.py",
+        "backend/tests/living_memory/test_world_model_mcp_catalog.py",
+        "backend/tests/living_memory/world_model_catalog_declaration.py",
+        "docs/logbook/entries/2026-12-12/073900-codex-ei-feishu-minutes-original-reader.md",
+        "docs/logbook/entries/2026-12-12/091300-codex-ei-minute-source-admission-and-retry.md",
+        "docs/logbook/entries/2026-12-12/124500-codex-ei-github-oauth-console-readback.md",
+        "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
+        "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
+        "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
+        "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
+        "docs/logbook/entries/2026-12-12/151900-codex-ei-minute-source-current-employee-integration.md",
+        "docs/logbook/entries/2026-12-12/153200-codex-ei-current-main-source-reconciliation.md",
+        "docs/logbook/entries/2026-12-12/154600-codex-ei-minute-settings-and-native-module-coverage.md",
+        "docs/logbook/entries/2026-12-12/160000-codex-ei-existing-connection-original-guidance.md",
+        "docs/logbook/entries/2026-12-12/161400-codex-ei-bot-fixture-and-core-source-custody.md",
+        "docs/logbook/entries/2026-12-12/163300-codex-ei-current-github-metadata-and-runtime-config.md",
+        "docs/logbook/entries/2026-12-12/163700-codex-ei-complete-owner-module-successor.md",
+        "docs/logbook/entries/2026-12-12/164600-codex-ei-current-official-skill-source-review.md",
+        "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
+        "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
+        "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
+        "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
+        "docs/logbook/evidence/2026-12-12/151900-ei-minute-source-current-employee-qualification.json",
+        "docs/logbook/evidence/2026-12-12/153200-ei-current-main-source-reconciliation.json",
+        "docs/logbook/evidence/2026-12-12/154600-ei-minute-settings-source-qualification.json",
+        "docs/logbook/evidence/2026-12-12/160000-ei-existing-connection-original-guidance.json",
+        "docs/logbook/evidence/2026-12-12/161400-ei-bot-fixture-and-core-source-custody.json",
+        "docs/logbook/evidence/2026-12-12/163300-ei-current-github-app-metadata.json",
+        "docs/logbook/evidence/2026-12-12/163300-ei-github-slack-runtime-config-preparation.json",
+        "docs/logbook/evidence/2026-12-12/163700-ei-current-complete-owner-module-qualification.json",
+        "docs/logbook/evidence/2026-12-12/164600-ei-current-official-skill-source-review.json",
+        "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
+        "docs/logbook/evidence/2026-12-15/072100-tob-immutable-skill-publication-identity.json",
+        "docs/reports/ei-provider-console-readback-2026-12-12.json",
+        "frontend/src/lib/developerSkillPackage.test.ts",
+        "infra/aca/release-compatibility.json",
+        "scripts/tests/test_export_official_agent_skills.sh",
+        "scripts/validation/harness_suites.json"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "server_contract": {
+      "disposition": "changed",
+      "paths": [
+        "backend/app/application/developer_platform/coding_agent_collaboration.py",
+        "backend/app/application/living_memory/ingestion.py",
+        "backend/app/application/living_memory/mcp.py",
+        "backend/app/application/living_memory/operation_recovery.py",
+        "backend/app/application/worker_jobs/result_metadata.py",
+        "workers/python/worker.py"
+      ],
+      "note": "Only actual listed source differences against immutable published110/131099fa are claimed. Complete prior110 decisions are preserved independently. The111 increment itself changes release identity only; actual current-source qualification and production/protected readback remain pending."
+    },
+    "workspace_cli": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Original CLI auto preflight on813 reports beta48 not_needed. Existing backend config changes remain in the complete application source but do not alter npm package identity or its scopes. Do not bump or skip an independently changed CLI distribution."
+    }
+  },
+  "current_complete112_projection_reconciliation_v3203": {
+    "contract": "exact_published_baseline_projection_reconciliation_v1",
+    "published_base_tag": "agent-skills-v1.7.111",
+    "published_base_sha": "853ea91265f9a9e936078a097bd752987408abb6",
+    "original_failure": "current-canonical-normal-complete-EI-full-release-v3202-owner/receipt.json",
+    "original_source_sha": "47229ec3ffbdc1fb8990233684ccda1794b15daa",
+    "dispositions": {
+      "canonical_skill": {
+        "changed_paths": [
+          ".agents/skills/corvio-operate-workspace/SKILL.md",
+          ".agents/skills/corvio-operate-workspace/references/enterprise-integration-setup.md"
+        ],
+        "unchanged_historical_paths": [
+          ".agents/skills/corvio-operate-workspace/CORVIO_SKILL_REVIEW.json"
+        ],
+        "prior_decision_sha256": "d136fa358f006ef724cacc109d56f9e504016071c2858ccdf6c7693642c9cee6"
+      },
+      "harness_and_mainline": {
+        "changed_paths": [
+          "backend/tests/integration/test_feishu_employee_import_authority.py",
+          "docs/logbook/weekly/2026-12-14_to_2026-12-20.md",
+          "docs/rfc/deploy-release-mainline-v1.md",
+          "docs/rfc/ei-feishu-customer-credential-employee-read-authority-v1.md",
+          "docs/rfc/enterprise-integration-onboarding-mainline-v1.md",
+          "docs/rfc/tob-run-dag-visualization-candidate-v1.md",
+          "scripts/validation/harness_suites.json"
+        ],
+        "unchanged_historical_paths": [
+          "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
+          "backend/tests/unit/test_feishu_employee_read_custody.py",
+          "docs/adr/0086-feishu-customer-custody-and-employee-doc-read-authority.md",
+          "docs/logbook/entries/2026-12-11/175400-codex-ei-original-operation-recovery.md",
+          "docs/logbook/entries/2026-12-11/180400-codex-ei-expand-migration-compatibility.md",
+          "docs/logbook/entries/2026-12-11/183800-codex-ei-worker-progress-recovery.md",
+          "docs/logbook/entries/2026-12-12/101500-codex-ei-employee-read-customer-app-preflight.md",
+          "docs/logbook/entries/2026-12-12/110000-codex-ei-employee-read-customer-app-implementation.md",
+          "docs/logbook/entries/2026-12-12/133000-codex-ei-chat-installation-and-employee-authority.md",
+          "docs/logbook/entries/2026-12-12/133500-codex-ei-official-partner-setup-reference.md",
+          "docs/logbook/entries/2026-12-12/135100-codex-ei-agent-configured-source-read-phase.md",
+          "docs/logbook/entries/2026-12-12/140600-codex-ei-import-installation-and-package-projections.md",
+          "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
+          "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
+          "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
+          "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
+          "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
+          "docs/logbook/entries/2026-12-12/evidence/135100-ei-function-setup-agent-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
+          "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
+          "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
+          "docs/rfc/feishu-minutes-original-source-v1.md",
+          "docs/rfc/world-model-dag-convergence-candidate-v1.md",
+          "docs/runbooks/FEISHU_ENTERPRISE_ONBOARDING.md"
+        ],
+        "prior_decision_sha256": "be8bba9534d75552c62cbb4b3ac1639253e688491858300e7310e4b0cda1c0f4"
+      },
+      "package_manifests": {
+        "changed_paths": [
+          "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh"
+        ],
+        "unchanged_historical_paths": [],
+        "prior_decision_sha256": "79eef20317bf9be2b30e73f43bfec99de32ff79f7d7b739308a1a1ad68ba0dbc"
+      },
+      "package_setup": {
+        "changed_paths": [],
+        "unchanged_historical_paths": [
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/SETUP.md"
+        ],
+        "prior_decision_sha256": "d6e423df5fa6788ec9303da6f7d2de8575d1e3065e3351cb5b1ebde51c3fbac8"
+      },
+      "public_release_assets": {
+        "changed_paths": [
+          ".agents/skills/corvio-operate-workspace/SKILL.md",
+          "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+          "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json"
+        ],
+        "unchanged_historical_paths": [
+          "frontend/src/app/(default)/developers/skills/corvio-operate-workspace/references/enterprise-integration-setup.md/route.ts",
+          "frontend/src/lib/developerSkillPackage.ts",
+          "scripts/export-official-agent-skills.sh"
+        ],
+        "prior_decision_sha256": "a0ed265af1d1beeeac24a78bda3cb801a40e7337564ece8e7cbb007a432bb976"
+      },
+      "release_evidence": {
+        "changed_paths": [
+          "backend/tests/integration/test_feishu_interaction_grant_transactions.py",
+          "infra/aca/release-compatibility.json",
+          "scripts/validation/harness_suites.json"
+        ],
+        "unchanged_historical_paths": [
+          "backend/tests/fixtures/ei-official-skill-reviewed-source-2026-12-12.json",
+          "backend/tests/integration/test_ei_source_migration_compatibility.py",
+          "backend/tests/living_memory/test_explicit_operation_recovery.py",
+          "backend/tests/living_memory/test_world_model_mcp_catalog.py",
+          "backend/tests/living_memory/world_model_catalog_declaration.py",
+          "docs/logbook/entries/2026-12-12/073900-codex-ei-feishu-minutes-original-reader.md",
+          "docs/logbook/entries/2026-12-12/091300-codex-ei-minute-source-admission-and-retry.md",
+          "docs/logbook/entries/2026-12-12/124500-codex-ei-github-oauth-console-readback.md",
+          "docs/logbook/entries/2026-12-12/142400-codex-ei-chat-provider-phase-and-setup-review.md",
+          "docs/logbook/entries/2026-12-12/143100-codex-ei-agent-validation-current-workspace-and-read-phase.md",
+          "docs/logbook/entries/2026-12-12/144000-codex-ei-retained-feishu-caller-phase.md",
+          "docs/logbook/entries/2026-12-12/145630-codex-ei-setup-current-actor-and-installation.md",
+          "docs/logbook/entries/2026-12-12/151900-codex-ei-minute-source-current-employee-integration.md",
+          "docs/logbook/entries/2026-12-12/153200-codex-ei-current-main-source-reconciliation.md",
+          "docs/logbook/entries/2026-12-12/154600-codex-ei-minute-settings-and-native-module-coverage.md",
+          "docs/logbook/entries/2026-12-12/160000-codex-ei-existing-connection-original-guidance.md",
+          "docs/logbook/entries/2026-12-12/161400-codex-ei-bot-fixture-and-core-source-custody.md",
+          "docs/logbook/entries/2026-12-12/163300-codex-ei-current-github-metadata-and-runtime-config.md",
+          "docs/logbook/entries/2026-12-12/163700-codex-ei-complete-owner-module-successor.md",
+          "docs/logbook/entries/2026-12-12/164600-codex-ei-current-official-skill-source-review.md",
+          "docs/logbook/entries/2026-12-12/191500-codex-ei-official-package-release-preparation.md",
+          "docs/logbook/entries/2026-12-12/evidence/142400-ei-chat-feishu-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/142400-ei-setup-review-successor-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/143100-ei-agent-validation-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/144000-ei-retained-feishu-phase-qualification.json",
+          "docs/logbook/entries/2026-12-12/evidence/145630-ei-setup-current-actor-qualification.json",
+          "docs/logbook/entries/2026-12-15/072100-codex-tob-immutable-skill-publication-identity.md",
+          "docs/logbook/evidence/2026-12-12/151900-ei-minute-source-current-employee-qualification.json",
+          "docs/logbook/evidence/2026-12-12/153200-ei-current-main-source-reconciliation.json",
+          "docs/logbook/evidence/2026-12-12/154600-ei-minute-settings-source-qualification.json",
+          "docs/logbook/evidence/2026-12-12/160000-ei-existing-connection-original-guidance.json",
+          "docs/logbook/evidence/2026-12-12/161400-ei-bot-fixture-and-core-source-custody.json",
+          "docs/logbook/evidence/2026-12-12/163300-ei-current-github-app-metadata.json",
+          "docs/logbook/evidence/2026-12-12/163300-ei-github-slack-runtime-config-preparation.json",
+          "docs/logbook/evidence/2026-12-12/163700-ei-current-complete-owner-module-qualification.json",
+          "docs/logbook/evidence/2026-12-12/164600-ei-current-official-skill-source-review.json",
+          "docs/logbook/evidence/2026-12-12/191500-ei-official-package-110-preparation.json",
+          "docs/logbook/evidence/2026-12-15/072100-tob-immutable-skill-publication-identity.json",
+          "docs/reports/ei-provider-console-readback-2026-12-12.json",
+          "frontend/src/lib/developerSkillPackage.test.ts",
+          "scripts/tests/test_export_official_agent_skills.sh"
+        ],
+        "prior_decision_sha256": "0aa5c6d72be286e55c9dc7df856b0e28ab0c4ee99a21a60bc9b34938dddd7159"
+      },
+      "server_contract": {
+        "changed_paths": [
+          "backend/app/application/developer_platform/coding_agent_collaboration.py",
+          "workers/python/worker.py"
+        ],
+        "unchanged_historical_paths": [
+          "backend/app/application/living_memory/ingestion.py",
+          "backend/app/application/living_memory/mcp.py",
+          "backend/app/application/living_memory/operation_recovery.py",
+          "backend/app/application/worker_jobs/result_metadata.py"
+        ],
+        "prior_decision_sha256": "4205ad00d0f92acd916ada69bcb38ac8e855796caa84fc1b079b089d1cf6d120"
+      }
+    },
+    "Skill_and_review_bytes_changed": false,
+    "controller_or_runtime_changes": false,
+    "original_review_freshness_claimed": false,
+    "whole_goal_complete": false
+  },
+  "prior_complete112_projection_decisions_before_source_review_refresh_v3214": {
+    "canonical_skill": {
+      "disposition": "changed",
+      "paths": [
+        ".agents/skills/corvio-operate-workspace/SKILL.md",
+        ".agents/skills/corvio-operate-workspace/references/enterprise-integration-setup.md"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 2 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "external_marketplaces": {
+      "disposition": "external_pending",
+      "paths": [],
+      "note": "External directory submissions and approval remain pending. The mandatory managed public repository/immutable Release/website parity is executed by the original protected publisher, not inferred from this source commit."
+    },
+    "harness_and_mainline": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/integration/test_feishu_employee_import_authority.py",
+        "docs/logbook/weekly/2026-12-14_to_2026-12-20.md",
+        "docs/rfc/deploy-release-mainline-v1.md",
+        "docs/rfc/ei-feishu-customer-credential-employee-read-authority-v1.md",
+        "docs/rfc/enterprise-integration-onboarding-mainline-v1.md",
+        "docs/rfc/tob-run-dag-visualization-candidate-v1.md",
+        "scripts/validation/harness_suites.json"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 7 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "help_center": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "No source change in this projection against the immutable published110 baseline. Preserve its current behavior and independent acceptance boundaries; do not claim a changed path or new deployed effect."
+    },
+    "package_manifests": {
+      "disposition": "changed",
+      "paths": [
+        "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/hooks/session-start.sh"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 5 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "package_setup": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 0 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "public_release_assets": {
+      "disposition": "changed",
+      "paths": [
+        ".agents/skills/corvio-operate-workspace/SKILL.md",
+        "packaging/corvio-agent-skills/.claude-plugin/marketplace.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.claude-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/.codex-plugin/plugin.json",
+        "packaging/corvio-agent-skills/plugins/corvio-workspace/plugin.json"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 5 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "release_evidence": {
+      "disposition": "changed",
+      "paths": [
+        "backend/tests/integration/test_feishu_interaction_grant_transactions.py",
+        "infra/aca/release-compatibility.json",
+        "scripts/validation/harness_suites.json"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 3 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "server_contract": {
+      "disposition": "changed",
+      "paths": [
+        "backend/app/application/developer_platform/coding_agent_collaboration.py",
+        "workers/python/worker.py"
+      ],
+      "note": "Current complete 1.7.112 candidate relative to immutable published 1.7.111/853ea912: 2 actual declared source changes. The complete earlier projection decision and its historical qualification are retained under prior_complete112_projection_decisions_v3203. Unchanged historical paths are not current deltas; release identity, source qualification, installed Host and protected public readback remain separate."
+    },
+    "workspace_cli": {
+      "disposition": "unchanged_compatible",
+      "paths": [],
+      "note": "Original CLI auto preflight on813 reports beta48 not_needed. Existing backend config changes remain in the complete application source but do not alter npm package identity or its scopes. Do not bump or skip an independently changed CLI distribution."
+    }
+  },
+  "current_complete112_source_review_refresh_v3214": {
+    "contract": "current_first_party_source_review_integrity_refresh_v1",
+    "actual_digest": "01ee0eac0b7c6094a5723e8a9de7718f485549f9a3dd586c4a958648ca227638",
+    "six_source_files_unchanged": true,
+    "qualified_source_lineage": "/tmp/corvio-ei-organization-group-20261214-v1/current-canonical-Skill-six-file-qualified-source-lineage-v3214.json",
+    "static_analyzer_report": "/tmp/corvio-ei-organization-group-20261214-v1/current-canonical-Skill-static-source-analysis-v3213.json",
+    "complete_original_review_retained": true,
+    "original_publisher": "current-canonical-normal-complete-EI-full-release-v3204-owner",
+    "original_publisher_status": "CANCELLED_BEFORE_PUBLISH_FOR_ACTUAL_STALE_REVIEW_METADATA",
+    "new_independent_or_Host_acceptance_claimed": false
   }
 }

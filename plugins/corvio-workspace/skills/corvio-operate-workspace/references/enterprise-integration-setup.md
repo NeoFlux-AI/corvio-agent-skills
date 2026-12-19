@@ -21,6 +21,18 @@ Reuse an existing application, connection and finalized original when their
 identity, required revision and current authorized scope match. Give the existing
 configuration and required delta rather than starting another application, group
 or import.
+
+When the Host's selected-source connection schema offers
+`credential_use=current_personal_source_v1`, pass that exact use on the connection
+lookup, verification and preparation that reuse the employee's current personal
+connection. Require its exact returned use and carry it unchanged through the
+selected Grant, Consent and Original. An omitted use preserves the older dedicated
+connection lookup; its pending result alone does not invalidate a verified current
+personal login. Connection readiness still supplies neither resource consent nor
+model processing or shared audience authority. If the Host lacks that field or
+operation, keep the proven authorization and report the precise transport gap;
+do not invent a parameter or repeat OAuth to compensate for an unavailable path.
+
 Install or modify local tooling when the user's setup request needs it and the
 Host has no adequate existing capability; do not install it for inspection.
 
