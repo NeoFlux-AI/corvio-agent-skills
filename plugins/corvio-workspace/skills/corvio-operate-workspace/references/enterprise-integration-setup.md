@@ -75,13 +75,100 @@ the selected provider's permitted hosting model and the customer's agreement.
 Unknown hosting terms leave that credential handoff unresolved; independent
 lawful local reads can continue within their actual authority.
 
+## Organization sources in the current Team and work
+
+When the user's work uses organization resources, reuse the selected Team and
+installed customer application through the current **Settings → Connectors →
+Organization sources** entry, or the equivalent operations actually exposed by
+the Host. The hosted employee route remains useful for personal sources. A
+working personal connection does not require every employee to manage application
+secrets or create another application. Organization selection is performed by a
+member with current Team management authority; employees retain their own
+personal-source and interaction authority.
+
+For application group sources, discover the current application's joined groups
+using the returned pagination and native metadata. This coverage does not prove
+an employee membership list or a Project relationship. Select the exact groups
+and history window needed by the work. Unselected groups remain outside source
+capture; their discoverable names do not authorize message capture. Continue from the same
+returned selection and capture receipt. Removing an uncommitted selection differs
+from revoking a persisted Grant; use the current operation for that state and
+retain the resulting generation. Do not activate or reacquire a revoked selection.
+
+The organization document route selects its own original and permitted purpose.
+A group message containing a document or meeting URL does not authorize every
+linked resource. Preserve each original's provider identity, revision, coverage,
+permission and actual audience. Read the selected PRD through its current document
+authority; obtain a meeting original through its own implemented profile.
+
+Original retention, continuing acquisition, model/work use and Bot interaction
+are independently controlled. Follow the selected source's actual processing
+entry: organization documents have their own per-original processing permission;
+selected application groups and Bitable resources also offer a separate
+future-original Work-use entry with a permitted destination. Private employee
+sources keep their private processing path. Reuse current valid permissions and
+request only a demonstrated missing purpose or audience decision. Carry the
+returned source, current policy/consent generation and supported work destination
+into the chosen existing work owner. A policy or permission receipt does not
+establish processing, a completed Core job or the requested work result. A denied
+or pending purpose stays unresolved while independent authorized work continues.
+
+Use the existing Project when the user or current work receipt selects it. A
+logical work destination does not require moving every original's physical Node
+or changing its permission ceiling. For an explicitly selected original archive,
+use its current supported directory and authority. Choose the semantic owner
+from the unfinished result. Available WorkEvent owns selected current cognition
+and its claim projections; an undecided complete plan or broader document
+transformation keeps the existing Question/Writer owner. Do not submit the same
+packet through both merely to demonstrate completion. Reuse already incorporated
+evidence and consume the chosen operation's actual effects. A requested complete
+plan needs its body, citations and canonical reader link. Preserve incomplete
+coverage, source-supported facts, recorded commitments and proposed changes as
+distinct claims. Keep an unrecorded owner, deadline or approval unknown or
+proposed; neither a transcript nor the Agent's suggestion establishes an adopted
+decision. Source retention alone does not create a second graph or an editable
+Corvio-owned document.
+
+A fixed captured history window does not cover future messages outside that
+window. Verify the actual continuation owner, current credentials, selected
+window/checkpoint and completed revision before reporting that a source remains
+current. Revoking continued acquisition, work use or group interaction affects
+its own operation; it does not grant another operation or erase retained evidence
+without that owner's actual result.
+
+## Group interaction and the answer's audience
+
+Use the existing Bot interaction entry only when offered for the selected Team,
+installation, member and group. Each employee's opt-in controls that employee's
+interaction. Group membership and application installation do not supply private
+source access, unrestricted actions or authority to publish an answer to the group.
+
+The current implemented delivery is a protected link to the originating
+employee's personal Question. Verify the actual event, original job/question and
+same-message delivery readback. The group card must not disclose the private
+question or answer. A second Team member's membership does not make that personal
+Question readable.
+
+An output-mode value alone is not a sharing capability. Reviewed sharing and
+answers visible to the whole group require their actual supported content,
+source/recipient authority and independent publication owner. When those modes
+are unavailable, report that specific gap and continue the currently supported
+interaction; do not describe a protected personal link as a shared group answer.
+Similarly, successful provider setup and an Agent-created test message do not
+prove a real employee mention or a useful cited answer. Verify those effects
+separately when the user's goal requires them. A required cited answer visible to
+the group remains unfinished until the actual publication owner supports and
+verifies it; successful protected-link interaction does not close that result.
+
 ## A selected meeting original in Corvio
 
 Use the selected Workspace's current **Settings → Connectors** entry when it
 actually offers meeting originals, or the equivalent functions exposed by the
-current Host. Choose the installed application explicitly, then obtain the
-employee's own meeting authorization. Application installation readiness and a
-local CLI login do not supply that Corvio employee Grant. For the implemented
+current Host. Choose the existing installed application explicitly and reuse the
+employee's current verified meeting authorization and selected Grant when their
+identity, scope and purpose match. Request official employee consent only for a
+demonstrated missing meeting capability; application readiness and a local CLI
+login cannot substitute for that Corvio Grant. For the implemented
 Feishu Minute transcript profile, current read/export requires
 `minutes:minutes.basic:read` and `minutes:minutes.transcript:export`; inspect the
 actual selected capability and result before asking for permission changes.
@@ -93,6 +180,18 @@ export alone does not satisfy this resource authority. Keep other shared Minutes
 at that typed boundary and continue with independent authorized material.
 Confirm private retention only when the user's request authorizes it. Being a
 meeting participant does not establish ownership or artifact access.
+
+The employee's own Minute remains private under this profile, including any
+source-derived work. It can support that employee's private plan when current
+processing permission allows it; it cannot supply private facts to a Team-shared
+plan merely because the same Team or Project is selected. Continue the shared
+plan from its independently authorized group and document sources. If the
+requested shared result depends on the Minute, retain that unfinished
+audience/capability boundary rather than silently omitting the requirement or
+promoting the source. Another employee's private document or Minute remains
+outside this selection. Existing GitHub or classic Slack private sources follow
+the same audience principle without repeating verified connection setup.
+
 This retains an original, without enabling model processing, search, learning,
 automatic synchronization or an external action. Any subsequent current-work
 use follows the main Skill's existing Source policy and work owner.
@@ -162,8 +261,8 @@ official file carrier. A remote tool cannot fetch an arbitrary Host-local path.
 Do not retranscribe a full source into instruction or invent a fetchable URL.
 
 Preserve provider resource identity, original revision, acquisition identity,
-coverage, permitted purpose and current private audience with the returned
-original receipt. An Agent-created copy has its actual import provenance; it
+coverage, permitted purpose and the source's actual current audience with the
+returned original receipt. An Agent-created copy has its actual import provenance; it
 does not become a native provider grant or a continuous connection. Reuse the
 finalized Source identity for subsequent authorized work rather than uploading
 the same successful original again.
